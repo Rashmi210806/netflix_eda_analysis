@@ -64,3 +64,7 @@ The project includes:
 ## Author
 
 Created as part of the AI & Machine Learning Internship at Pluto Academy.
+
+## Google Colab Notebook
+
+https://colab.research.google.com/drive/1hRfYPBjb1KEswQhTnYtsuSu1d9aapYfA?usp=sharing
